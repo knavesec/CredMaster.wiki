@@ -17,5 +17,5 @@ credmaster.py \<usual arguments\> --threads 5 --force
 ### Example Command
 
 ```
-credmaster.py <usual arguments> --url https://example.okta.com
+credmaster.py <usual arguments> --plugin okta --url https://example.okta.com
 ```

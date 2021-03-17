@@ -13,5 +13,5 @@ Throttle settings may depend on a per-application basis. Use your own discretion
 ### Example Command
 
 ```
-credmaster.py <usual arguments> -m fortinetvpn --url https://example.com {--domain super_sweet_domain}
+credmaster.py <usual arguments> --plugin fortinetvpn --url https://example.com {--domain super_sweet_domain}
 ```

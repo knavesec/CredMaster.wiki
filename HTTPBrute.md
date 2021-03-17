@@ -13,5 +13,5 @@ Throttle settings may depend on a per-application basis. Use at your own discret
 ### Example Command
 
 ```
-credmaster.py <usual arguments> -m HTTPBrute --url https://example.com/endpoint/to/test --auth basic/digest/ntlm
+credmaster.py <usual arguments> --plugin HTTPBrute --url https://example.com/endpoint/to/test --auth basic/digest/ntlm
 ```
