@@ -1,19 +1,19 @@
-### Usage Overview
-
-A few prerequisites are required to use CredMaster to the fullest. 
+A few prerequisites are required to use CredMaster to the fullest.
 
 * AWS access keys
-* Working Python3 environment 
+* Python3
 * A supported target
+
+AWS access keys can be acquired from the AWS website, a helpful blog can be found here: https://bond-o.medium.com/aws-pass-through-proxy-84f1f7fa4b4b
 
 #### Example Usage
 
 This will run the o365 module with 5 threads and a 10-20 second jitter. It will attempt 3 passwords every 6 hrs (360 min).
 
 ```
-python3 credmaster.py --access_key <key> --secret_access_key <key> \ 
-    --plugin o365 \ 
-    -u userfile.txt -p passfile.txt -a useragents.txt -o outputfile \ 
+python3 credmaster.py --access_key <key> --secret_access_key <key> \
+    --plugin o365 \
+    -u userfile.txt -p passfile.txt -a useragents.txt -o outputfile \
     -t 5 -j 20 -m 10 -d 360 --passwordsperdelay 3
 ```
 
@@ -67,12 +67,12 @@ optional arguments:
 
 #### Command line option details
 
-* `--threads` - The number of attempts to make at the same time. Each thread is a unique AWS region so there is less overlap. The max number of threads is 15.
-* `--useragentfile` - A list of user agents to rotate through while password spraying.
+* `--threads` - The number of attempts to make at the same time. Each thread is a unique AWS region so there is less overlap. The max number of threads is 15
+* `--useragentfile` - A list of user agents to rotate through while password spraying
 * `--plugin` - The module/target you wish to use during your password spraying attempts
-* `--jitter` and `--jitter_min` - Random jitter value between login attempts. 
-* `--delay` - Provided with a password list, this option allows us to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
-* `--passwordsperdelay` - The number of passwords per delay cycle. This is helpful for when the lockout counter is high (10 passwords) and you can spray more than one password per delay. 
+* `--jitter` and `--jitter_min` - Upper and lower jitter limits, alters time between login attempts
+* `--delay` - Provided with a password list, this option allows you to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
+* `--passwordsperdelay` - The number of passwords per delay cycle. This is helpful for when the lockout counter is high (10 passwords) and you can spray more than one password per delay.
 * `--access_key`, `--secret_access_key`, `--profile_name` and `--session_token` - Parameters for AWS access to create FireProx API proxies for use during spraying.
 * `--config` - An easy way to specify a file that you can store your AWS access tokens in. A template can be found in this repo.
-* `--clean` - remove all APIs from AWS. If you cancel your operations mid-spray you may have leftover API gateways. This cleans them up.
+* `--clean` - remove all APIs from AWS. If you cancel your operations mid-spray, credmaster may leave API gateways configured. This cleans them up.
