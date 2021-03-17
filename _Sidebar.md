@@ -27,5 +27,3 @@
  [Anonymity](Anonymity)
 
  [Credits](Credits)
-
- [Screenshots](Screenshots)
