@@ -2,6 +2,8 @@
 
 CredMaster allows you to launch a password spray via Amazon AWS passthrough proxies, shifting the requesting IP address for every authentication attempt. This dynamically creates FireProx APIs for evasive password sprays, and spoofs tracking headers to avoid detection.
 
+This was released in this blog post: https://whynotsecurity.com/blog/credmaster
+
 ### Features:
 
 * Fully supports all AWS Regions

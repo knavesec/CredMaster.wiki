@@ -8,4 +8,4 @@ CredMaster fixes a number of potential anonymity issues with password spraying a
     * `x-amzn-apigateway-api-id` leaks the API ID of the FireProx instance tied to your account
     * `X-Amzn-Trace-Id` leaks some AWS data, unsure what it is, but still good to spoof
 
-Further data and screenshots will be in an upcoming blog post.
+Further data and screenshots can be found in this [blogpost](https://whynotsecurity.com/blog/credmaster/#staying-anonymous).

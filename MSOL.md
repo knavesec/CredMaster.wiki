@@ -10,7 +10,7 @@ This plugin does not require any additional arguments.
 
 ### Throttle Notes
 
-TBD, more research required (feel free to PR with notes). Azure SmartLockout can apply to rate limit requests, however I've only dealt with that for tools that do not rotate IP addresses.
+Azure Smart Lockout can apply to rate limit requests, however I've only dealt with that for tools that do not rotate IP addresses. According to DaftHack's original MSOLSpray tool, he noted that it appeared to avoid getting blocked by Azure Smart Lockout during testing.
 
 ### Example Command
 

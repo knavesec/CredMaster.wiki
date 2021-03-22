@@ -25,8 +25,6 @@ python3 credmaster.py --access_key <key> --secret_access_key <key> \
     -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1
 ```
 
----
-
 #### Help Message
 
 ```

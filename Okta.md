@@ -11,7 +11,7 @@ The Okta plugin adds one new required argument, `--url`, and one optional argume
 Okta throttles based on the `number of authentication attempts / time`, running multiple threads will result in getting throttled _very_ quickly. It is highly recommended to use only one thread. CredMaster will warn you if more than one is used. Adding a jitter/delay can also help with this problem.
 
 ```
-credmaster.py \<usual arguments\> --threads 5 --force
+credmaster.py <usual arguments> --threads 5 --force
 ```
 
 ### Example Command
