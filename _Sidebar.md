@@ -10,11 +10,13 @@
 
  [Overview](Plugin-Overview)
 
- [Okta](Okta)
+ [OWA](OWA)
+
+ [O365](O365)
 
  [MSOL](MSOL)
 
- [O365](O365)
+ [Okta](Okta)
 
  [FortinetVPN](FortinetVPN)
 
