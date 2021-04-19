@@ -12,6 +12,8 @@
 
  [OWA](OWA)
 
+ [EWS](EWS)
+
  [O365](O365)
 
  [MSOL](MSOL)
