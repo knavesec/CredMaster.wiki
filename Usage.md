@@ -25,6 +25,29 @@ python3 credmaster.py --access_key <key> --secret_access_key <key> \
     -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1
 ```
 
+This will run the MSOL module with a userpass file and config file
+
+```
+python3 credmaster.py --config aws.config --plugin msol -f userpass.txt -a useragents.txt
+```
+
+#### Utilities
+
+Destroy all FireProx created APIs
+```
+python3 credmaster.py {access args} --clean
+```
+
+List all APIs with ID, name and creation date
+```
+python3 credmaster.py {access args} --api_list
+```
+
+Delete a single API
+```
+python3 credmaster.py {access args} --api_destroy {api id}
+```
+
 #### Help Message
 
 ```
@@ -35,6 +58,8 @@ optional arguments:
                         Username file
   -p PASSWORDFILE, --passwordfile PASSWORDFILE
                         Password file
+  -f USERPASSFILE, --userpassfile USERPASSFILE
+                        Username-Password file (one-to-one map, colon separated)
   -a USERAGENTFILE, --useragentfile USERAGENTFILE
                         Useragent file
   -o OUTFILE, --outfile OUTFILE
@@ -58,15 +83,17 @@ optional arguments:
   --session_token SESSION_TOKEN
                         AWS Session Token
   --config CONFIG       Authenticate to AWS using config file aws.config
-  --clean               Clean up ALL AWS APIs from every region, warning irreversible
+  --clean               Clean up all fireprox AWS APIs from every region, warning irreversible
+  --api_destroy API_DESTROY
+                        Destroy single API instance, by API ID
+  --api_list            List all fireprox APIs
 ```
-
----
 
 #### Command line option details
 
 * `--threads` - The number of attempts to make at the same time. Each thread is a unique AWS region so there is less overlap. The max number of threads is 15
 * `--useragentfile` - A list of user agents to rotate through while password spraying
+* `--userpassfile` - A file containing username and password combinations, separated by a colon
 * `--plugin` - The module/target you wish to use during your password spraying attempts
 * `--jitter` and `--jitter_min` - Upper and lower jitter limits, alters time between login attempts
 * `--delay` - Provided with a password list, this option allows you to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
@@ -74,3 +101,5 @@ optional arguments:
 * `--access_key`, `--secret_access_key`, `--profile_name` and `--session_token` - Parameters for AWS access to create FireProx API proxies for use during spraying.
 * `--config` - An easy way to specify a file that you can store your AWS access tokens in. A template can be found in this repo.
 * `--clean` - remove all APIs from AWS. If you cancel your operations mid-spray, credmaster may leave API gateways configured. This cleans them up.
+* `--api_destroy` - remove a single API by ID
+* `--api_list` - list all APIs with information about them
