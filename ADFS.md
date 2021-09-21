@@ -2,7 +2,7 @@
 
 The ADFS module is for brute-forcing on-prem ADFS instances using the "/adfs/ls/" URI method. 
 
-Compliments of [@frycos](https://twitter.com/frycos)
+Code and technique compliments of [@frycos](https://twitter.com/frycos)
 
 ### Unique Command Line Options
 
@@ -10,7 +10,7 @@ The OWA plugin adds one new required argument, `--url`.
 
 ### Throttle Notes
 
-On prem ADFS has no throttle detection/prevention techniques. Spray to your hearts content, but watch out for lockouts.
+On prem ADFS can employ smart lockout for password spraying, this is difficult to detect. More information can be found here: [https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/operations/configure-ad-fs-extranet-smart-lockout-protection](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/operations/configure-ad-fs-extranet-smart-lockout-protection) (thanks [@sprocket_ed](https://twitter.com/sprocket_ed)) 
 
 ### Example Command
 
