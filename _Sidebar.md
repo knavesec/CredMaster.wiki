@@ -26,6 +26,8 @@
  
  [ADFS](ADFS)
 
+ [AzureSSO](AzureSSO)
+
 # Misc
 
  [Development](Development)
