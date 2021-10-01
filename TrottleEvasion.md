@@ -2,7 +2,9 @@ Throttle evasion works on a case-by-case basis, depending on the target.
 
 #### Target-Specific Systems
 
-Any on-prem system, most likely has less sophisticated rate-limiting tech, but larger companies like Microsoft/Okta have better  a targets on-prem systems are likely to have less sophisticated rate-limiting capabilities. Larger authentication providers like Microsoft & Okta do a good job of detecting and throtting password spray attempts, which make life more difficult for us!
+Facing throttling depends heavily on what system you're targeting.
+
+Any on-prem system most likely has less sophisticated rate-limiting tech as it largely relies on client side implementation and tuning. Larger authentication providers like Microsoft & Okta do a good job of detecting and throtting password spray attempts, which make life more difficult for us!
 
 #### Big Auth Systems
 

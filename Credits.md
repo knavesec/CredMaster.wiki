@@ -6,3 +6,5 @@ First, shoutout to [@ustayready](https://twitter.com/ustayready) for his [CredKi
 - Oliver Morton ([grimhacker](https://twitter.com/grimhacker)) - Office365UserEnum tool
 - Marcello ([byt3bl33d3r](https://twitter.com/byt3bl33d3r)) - SprayingToolkit
 - Erforschr - HTTP Bruteforce tool
+- Florian Hauser ([frycos](https://twitter.com/frycos) from [codewhitesec](https://twitter.com/codewhitesec)) - ADFS plugin
+- [nyxgeek](https://twitter.com/nyxgeek) - Azure AD Seamless SSO python implementation
