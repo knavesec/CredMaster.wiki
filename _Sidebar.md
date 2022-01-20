@@ -16,6 +16,8 @@
 
  [O365](O365)
 
+ [O365Enum](O365Enum)
+
  [MSOL](MSOL)
 
  [Okta](Okta)
@@ -23,7 +25,7 @@
  [FortinetVPN](FortinetVPN)
 
  [HTTPBrute](HTTPBrute)
- 
+
  [ADFS](ADFS)
 
  [AzureSSO](AzureSSO)
