@@ -17,18 +17,18 @@ python3 credmaster.py --access_key <key> --secret_access_key <key> \
     -t 5 -j 20 -m 10 -d 360 --passwordsperdelay 3
 ```
 
-This will run the Okta module with one thread and a 10-30 second jitter. It will attempt one password every one hour (60 min).
+This will run the Okta module with one thread and a 10-30 second jitter. It will attempt one password every one hour (60 min) with a randomized user list.
 
 ```
 python3 credmaster.py --access_key <key> --secret_access_key <key> \
     --plugin okta -u userfile.txt -p passfile.txt -a useragents.txt -o outputfile \
-    -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1
+    -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1 -r
 ```
 
-This will run the MSOL module with a userpass file and config file
+This will run the MSOL module with a userpass file and config file, with a custom header on each request for attribution
 
 ```
-python3 credmaster.py --config aws.config --plugin msol -f userpass.txt -a useragents.txt
+python3 credmaster.py --config aws.config --plugin msol -f userpass.txt -a useragents.txt --header "X-ID: ABCD"
 ```
 
 #### Utilities
@@ -72,6 +72,8 @@ optional arguments:
                         Minimum jitter time in seconds, defaults to 0
   -d DELAY, --delay DELAY
                         Delay between unique passwords, in minutes
+  -r, --randomize       Randomize the input list of usernames to spray (will remain the same password)
+  --header HEADER       Add a custom header to each request for attribution, specify "X-Header: value"
   --passwordsperdelay PASSWORDSPERDELAY
                         Number of passwords to be tested per delay cycle
   --profile_name PROFILE_NAME
@@ -97,6 +99,8 @@ optional arguments:
 * `--plugin` - The module/target you wish to use during your password spraying attempts
 * `--jitter` and `--jitter_min` - Upper and lower jitter limits, alters time between login attempts
 * `--delay` - Provided with a password list, this option allows you to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
+* `--randomize` - Take the input list of users and randomize the order in which the users are attempted
+* `--header` - Add a custom specified header to each authentication request made. Helpful for when a client wants to know which attempts were yours, so they can be attributed
 * `--passwordsperdelay` - The number of passwords per delay cycle. This is helpful for when the lockout counter is high (10 passwords) and you can spray more than one password per delay.
 * `--access_key`, `--secret_access_key`, `--profile_name` and `--session_token` - Parameters for AWS access to create FireProx API proxies for use during spraying.
 * `--config` - An easy way to specify a file that you can store your AWS access tokens in. A template can be found in this repo.
