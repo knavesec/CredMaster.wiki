@@ -16,6 +16,8 @@ This plugin does not require any additional arguments, however as of now there i
 
 In requests, the site will respond with a "ThrottleStatus" variable. The script will warn if the request is throttled. Future functionality (unimplemented currently) would requeue throttled users with a time delay, to let the throttle lapse and get full coverage.
 
+This has been tested with 15 threads and the entirety of [statistically-likely-username's](https://github.com/insidetrust/statistically-likely-usernames) [jsmith.txt](https://github.com/insidetrust/statistically-likely-usernames/blob/master/jsmith.txt) userlist (~50k usernames). This resulted in zero throttling/rate-limiting from Microsoft. 
+
 ### Example Command
 
 ```
