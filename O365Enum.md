@@ -2,6 +2,8 @@
 
 The O365enum module is for users on Managed Office365 instances using the "login.microsoft.com" URL method. This only works for Managed environments, the script will warn if an unsupported domain is found in the users.
 
+_This plugin does not make an authentication request, however it does require an input password file due to tool design constraints. Will be fixed in a future update_
+
 This module was based off [Joe Helle's](https://twitter.com/joehelle) [Oh365UserFinder](https://github.com/dievus/Oh365UserFinder) tool and [Cameron Geehr's](https://twitter.com/BarrelTit0r) [o365enum](https://github.com/BarrelTit0r/o365enum) tool.
 
 Plugin was compiled by [Max Gruenberg](https://twitter.com/Max_Gruenberg)
