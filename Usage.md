@@ -74,6 +74,8 @@ optional arguments:
                         Delay between unique passwords, in minutes
   -r, --randomize       Randomize the input list of usernames to spray (will remain the same password)
   --header HEADER       Add a custom header to each request for attribution, specify "X-Header: value"
+  --weekday-warrior WEEKDAY_WARRIOR
+                        If you don't know what this is don't use it, input is timezone UTC offset
   --passwordsperdelay PASSWORDSPERDELAY
                         Number of passwords to be tested per delay cycle
   --profile_name PROFILE_NAME
@@ -101,6 +103,7 @@ optional arguments:
 * `--delay` - Provided with a password list, this option allows you to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
 * `--randomize` - Take the input list of users and randomize the order in which the users are attempted
 * `--header` - Add a custom specified header to each authentication request made. Helpful for when a client wants to know which attempts were yours, so they can be attributed
+* `--weekday-warrior` - Spray at 7AM, 11AM and 3PM based off an input UTC time, best for blending into network traffic
 * `--passwordsperdelay` - The number of passwords per delay cycle. This is helpful for when the lockout counter is high (10 passwords) and you can spray more than one password per delay.
 * `--access_key`, `--secret_access_key`, `--profile_name` and `--session_token` - Parameters for AWS access to create FireProx API proxies for use during spraying.
 * `--config` - An easy way to specify a file that you can store your AWS access tokens in. A template can be found in this repo.
