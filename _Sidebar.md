@@ -34,7 +34,7 @@
 
  [Development](Development)
 
- [Weekday Warrior](Weekday-Warrior]
+ [Weekday Warrior](WeekdayWarrior]
 
  [Throttle Evasion](ThrottleEvasion)
 
