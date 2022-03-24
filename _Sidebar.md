@@ -34,6 +34,8 @@
 
  [Development](Development)
 
+ [Weekday Warrior](Weekday-Warrior]
+
  [Throttle Evasion](ThrottleEvasion)
 
  [Anonymity](Anonymity)
