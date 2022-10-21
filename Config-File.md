@@ -16,6 +16,7 @@ Any configuration option can be specified via the config except utility options.
 
   "outfile" : null,              // Type: String, Any desired output location, ex: "./filename"
   "threads" : null,              // Type: Int, Desired number of threads, ex: 10 
+  "region" : null,               // Type: String, Desired AWS region for API creation, ex: "us-west-2"
   "jitter" : null,               // Type: Int, Jitter maximum in seconds, ex: 7
   "jitter_min" : null,           // Type: Int, Jitter minimum in seconds, ex: 4
   "delay" : null,                // Type: Int, delay between passwords in minutes, ex: 180
