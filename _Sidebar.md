@@ -6,6 +6,8 @@
 
  [Usage](Usage)
 
+ [Config File](Config-File)
+
 # Plugins
 
  [Overview](Plugin-Overview)
