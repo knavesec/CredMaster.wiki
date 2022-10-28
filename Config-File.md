@@ -27,6 +27,12 @@ Any configuration option can be specified via the config except utility options.
   "color" : false,               // Type: Bool, True for color, False for no color
 
   "slack_webhook" : null,        // Type: String, Slack webhook URL, ex: "https://hooks.slack.com/..."
+  "pushover_token" : null,       // Type: String, Pushover API token, ex: "abcdefg123456"
+  "pushover_user" : null,        // Type: String, Pushover API user, ex: "abcdefg123456"
+  "discord_webhook" : null,      // Type: String, Discord webhook URL, ex: "https://webhook.url/..." 
+  "teams_webhook" : null,        // Type: String, Teams webhook URL, ex: "https://webhook.url/..."
+  "operator_id" : null,          // Type: String, Name of operator for ID with teams using same webhook, ex: "knavesec"
+  "exclude_password" : false,    // Type: Bool, True if successful password should not be posted to notification system
 
   "access_key" : null,           // Type: String, FireProx AWS access key, ex: "AASE245DYH6632..."
   "secret_access_key" : null,    // Type: String, FireProx AWS secret access key, ex: "avrqr9iqovin4oriqoi3jceij2..."
