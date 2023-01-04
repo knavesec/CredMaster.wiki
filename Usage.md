@@ -22,7 +22,7 @@ This will run the Okta module with one thread and a 10-30 second jitter. It will
 ```
 python3 credmaster.py --access_key <key> --secret_access_key <key> \
     --plugin okta -u userfile.txt -p passfile.txt -a useragents.txt -o outputfile \
-    -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1 -r
+    -t 1 -j 30 -m 10 -d 60 --passwordsperdelay 1 -r --url https://example.okta.com
 ```
 
 This will run the MSOL module with a userpass file and config file, with a custom header on each request for attribution
