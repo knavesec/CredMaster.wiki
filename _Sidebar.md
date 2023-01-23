@@ -8,6 +8,8 @@
 
  [Config File](Config-File)
 
+ [Notifications](Notifications)
+
 # Plugins
 
  [Overview](Plugin-Overview)
