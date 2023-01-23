@@ -10,6 +10,8 @@
 
  [Notifications](Notifications)
 
+ [Fireprox Utilities]()
+
 # Plugins
 
  [Overview](Plugin-Overview)
