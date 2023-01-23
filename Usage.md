@@ -51,8 +51,10 @@ python3 credmaster.py {access args} --api_destroy {api id}
 #### Help Message
 
 ```
-optional arguments:
+options:
   -h, --help            show this help message and exit
+
+Basic Inputs:
   --plugin PLUGIN       Spray plugin
   -u USERFILE, --userfile USERFILE
                         Username file
@@ -62,23 +64,44 @@ optional arguments:
                         Username-Password file (one-to-one map, colon separated)
   -a USERAGENTFILE, --useragentfile USERAGENTFILE
                         Useragent file
+
+Advanced Inputs:
   -o OUTFILE, --outfile OUTFILE
                         Output file to write contents (omit extension)
   -t THREADS, --threads THREADS
                         Thread count (default 1, max 15)
+  --region REGION       Specify AWS Region to create API Gateways in
   -j JITTER, --jitter JITTER
                         Jitter delay between requests in seconds (applies per-thread)
   -m JITTER_MIN, --jitter_min JITTER_MIN
                         Minimum jitter time in seconds, defaults to 0
   -d DELAY, --delay DELAY
                         Delay between unique passwords, in minutes
+  --passwordsperdelay PASSWORDSPERDELAY
+                        Number of passwords to be tested per delay cycle
   -r, --randomize       Randomize the input list of usernames to spray (will remain the same password)
   --header HEADER       Add a custom header to each request for attribution, specify "X-Header: value"
   --weekday-warrior WEEKDAY_WARRIOR
                         If you don't know what this is don't use it, input is timezone UTC offset
-  --passwordsperdelay PASSWORDSPERDELAY
-                        Number of passwords to be tested per delay cycle
-  --profile_name PROFILE_NAME
+  --color               Output spray results in Green/Yellow/Red colors
+
+Notification Inputs:
+  --slack_webhook SLACK_WEBHOOK
+                        Webhook link for Slack notifications
+  --pushover_token PUSHOVER_TOKEN
+                        Token for Pushover notifications
+  --pushover_user PUSHOVER_USER
+                        User for Pushover notifications
+  --discord_webhook DISCORD_WEBHOOK
+                        Webhook link for Discord notifications
+  --teams_webhook TEAMS_WEBHOOK
+                        Webhook link for Teams notifications
+  --operator_id OPERATOR_ID
+                        Optional Operator ID for notifications
+  --exclude_password    Exclude discovered password in Notification message
+
+Fireprox Connection Inputs:
+  --profile_name PROFILE_NAME, --profile PROFILE_NAME
                         AWS Profile Name to store/retrieve credentials
   --access_key ACCESS_KEY
                         AWS Access Key
@@ -86,7 +109,9 @@ optional arguments:
                         AWS Secret Access Key
   --session_token SESSION_TOKEN
                         AWS Session Token
-  --config CONFIG       Authenticate to AWS using config file aws.config
+  --config CONFIG       Authenticate to AWS using config file config.json
+
+Fireprox Utility Options:
   --clean               Clean up all fireprox AWS APIs from every region, warning irreversible
   --api_destroy API_DESTROY
                         Destroy single API instance, by API ID
