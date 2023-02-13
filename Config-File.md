@@ -31,6 +31,7 @@ Any configuration option can be specified via the config except utility options.
   "pushover_user" : null,        // Type: String, Pushover API user, ex: "abcdefg123456"
   "discord_webhook" : null,      // Type: String, Discord webhook URL, ex: "https://webhook.url/..." 
   "teams_webhook" : null,        // Type: String, Teams webhook URL, ex: "https://webhook.url/..."
+  "keybase_webhook": null,       // Type: String, Keybase webhook URL, ex: "https://webhook.url/..."
   "operator_id" : null,          // Type: String, Name of operator for ID with teams using same webhook, ex: "knavesec"
   "exclude_password" : false,    // Type: Bool, True if successful password should not be posted to notification system
 
