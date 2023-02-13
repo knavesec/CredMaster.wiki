@@ -96,6 +96,8 @@ Notification Inputs:
                         Webhook link for Discord notifications
   --teams_webhook TEAMS_WEBHOOK
                         Webhook link for Teams notifications
+  --keybase_webhook KEYBASE_WEBHOOK
+                        Webhook for Keybase notifications
   --operator_id OPERATOR_ID
                         Optional Operator ID for notifications
   --exclude_password    Exclude discovered password in Notification message
