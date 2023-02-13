@@ -4,6 +4,7 @@ Notifications can be configured to alert the operator when a valid set of creden
 - Slack
 - Teams
 - Pushover
+- Keybase
 
 Notification systems are not "either/or", you can set up as many as desired and it will notify all configured. A sample alert is show below:
 
