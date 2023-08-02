@@ -25,6 +25,7 @@ Any configuration option can be specified via the config except utility options.
   "header" : null,               // Type: String, Custom header to be added to requests, ex: "X-Attribution: ThisWasSecurityFirm"
   "weekday_warrior" : null,      // Type: Int, UTC offset, see the wiki, ex: -6
   "color" : false,               // Type: Bool, True for color, False for no color
+  "trim" : false,                // Type: Bool, omit users with a successfully found password from further sprays
 
   "slack_webhook" : null,        // Type: String, Slack webhook URL, ex: "https://hooks.slack.com/..."
   "pushover_token" : null,       // Type: String, Pushover API token, ex: "abcdefg123456"
