@@ -64,6 +64,7 @@ Basic Inputs:
                         Username-Password file (one-to-one map, colon separated)
   -a USERAGENTFILE, --useragentfile USERAGENTFILE
                         Useragent file
+  --config CONFIG       Configure CredMaster using config file config.json
 
 Advanced Inputs:
   -o OUTFILE, --outfile OUTFILE
@@ -79,11 +80,18 @@ Advanced Inputs:
                         Delay between unique passwords, in minutes
   --passwordsperdelay PASSWORDSPERDELAY
                         Number of passwords to be tested per delay cycle
+  --batch_size BATCH_SIZE
+                        Number of request to perform per thread
+  --batch_delay BATCH_DELAY
+                        Delay between each thread batch, in minutes
   -r, --randomize       Randomize the input list of usernames to spray (will remain the same password)
   --header HEADER       Add a custom header to each request for attribution, specify "X-Header: value"
-  --weekday-warrior WEEKDAY_WARRIOR
+  --xforwardedfor XFORWARDEDFOR
+                        Make the X-Forwarded-For header a static IP instead of RNG
+  --weekday_warrior WEEKDAY_WARRIOR
                         If you don't know what this is don't use it, input is timezone UTC offset
   --color               Output spray results in Green/Yellow/Red colors
+  --trim, --remove      Remove users with found credentials from future sprays
 
 Notification Inputs:
   --slack_webhook SLACK_WEBHOOK
@@ -92,6 +100,12 @@ Notification Inputs:
                         Token for Pushover notifications
   --pushover_user PUSHOVER_USER
                         User for Pushover notifications
+  --ntfy_topic NTFY_TOPIC
+                        Topic for Ntfy notifications
+  --ntfy_host NTFY_HOST
+                        Ntfy host for notifications
+  --ntfy_token NTFY_TOKEN
+                        Ntfy token for private instances
   --discord_webhook DISCORD_WEBHOOK
                         Webhook link for Discord notifications
   --teams_webhook TEAMS_WEBHOOK
@@ -111,7 +125,6 @@ Fireprox Connection Inputs:
                         AWS Secret Access Key
   --session_token SESSION_TOKEN
                         AWS Session Token
-  --config CONFIG       Authenticate to AWS using config file config.json
 
 Fireprox Utility Options:
   --clean               Clean up all fireprox AWS APIs from every region, warning irreversible
@@ -130,6 +143,7 @@ Fireprox Utility Options:
 * `--delay` - Provided with a password list, this option allows you to set the amount of time to wait before attempting the next password in the file. This is helpful for preventing rate-limiting and account lockouts.
 * `--randomize` - Take the input list of users and randomize the order in which the users are attempted
 * `--header` - Add a custom specified header to each authentication request made. Helpful for when a client wants to know which attempts were yours, so they can be attributed
+* `--xforwardedfor` - Statically set the X-Forwarded-For header that by default is randomized. Specifying the fake source IP as part of your client's IP range may make them believe it is a false positive
 * `--weekday-warrior` - Spray at 7AM, 11AM and 3PM based off an input UTC time, best for blending into network traffic
 * `--passwordsperdelay` - The number of passwords per delay cycle. This is helpful for when the lockout counter is high (10 passwords) and you can spray more than one password per delay.
 * `--access_key`, `--secret_access_key`, `--profile_name` and `--session_token` - Parameters for AWS access to create FireProx API proxies for use during spraying.
