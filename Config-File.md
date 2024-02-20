@@ -22,7 +22,8 @@ Any configuration option can be specified via the config except utility options.
   "delay" : null,                // Type: Int, delay between passwords in minutes, ex: 180
   "passwordsperdelay" : null,    // Type: Int, number of passwords tried per delay cycle, ex: 3
   "randomize" : false,           // Type: Bool, True for randomization, False for as-is
-  "header" : null,               // Type: String, Custom header to be added to requests, ex: "X-Attribution: ThisWasSecurityFirm"
+  "header" : null,               // Type: String, Custom header to be added to requests, ex: "X-Attribution: ThisWasSecurityFirm"  
+  "xforwardedfor" : null,        // Type: String, Static setting for the X-Forwarded-For header instead of RNG, ex: "1.2.3.4"
   "weekday_warrior" : null,      // Type: Int, UTC offset, see the wiki, ex: -6
   "color" : false,               // Type: Bool, True for color, False for no color
   "trim" : false,                // Type: Bool, omit users with a successfully found password from further sprays
