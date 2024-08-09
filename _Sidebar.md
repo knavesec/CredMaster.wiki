@@ -20,23 +20,31 @@
 
  [EWS](EWS)
 
+ [ADFS](ADFS)
+
  [O365](O365)
 
  [O365Enum](O365Enum)
 
  [MSOL](MSOL)
 
+ [MSGraph](MSGraph)
+
+ [AZVault](AzureVault)
+
+ [AzureSSO](AzureSSO)
+
+ [HTTPBrute](HTTPBrute)
+
+ [HTTPPost](HTTPPost)
+
  [Okta](Okta)
 
  [FortinetVPN](FortinetVPN)
 
- [HTTPBrute](HTTPBrute)
-
- [ADFS](ADFS)
-
- [AzureSSO](AzureSSO)
-
  [GmailEnum](GmailEnum)
+
+ [PingFed](PingFed)
 
 # Misc
 
